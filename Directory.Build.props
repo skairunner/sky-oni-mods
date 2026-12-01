@@ -8,6 +8,7 @@
     <Authors>Skyrunner</Authors>
     <Product>sky-oni-mods</Product>
     <Copyright>MIT</Copyright>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
   </PropertyGroup>
 
   <ItemDefinitionGroup>
@@ -17,19 +18,21 @@
 
   <ItemGroup Condition=" '$(GenerateYAML)' == 'true' ">
     <PackageReference Include="Cairath.ONIMetadataFileGenerator" Version="1.0.0">
-        <ExcludeAssets>runtime</ExcludeAssets>
+      <ExcludeAssets>runtime</ExcludeAssets>
     </PackageReference>
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="ILRepack.Lib.MSBuild.Task" Version="2.0.34.2" />
+    <PackageReference Include="ILRepack.Lib.MSBuild.Task" Version="2.0.48" />
     <Reference Include="0Harmony" />
     <Reference Include="Assembly-CSharp" />
     <Reference Include="Assembly-CSharp-firstpass" />
     <Reference Include="UnityEngine.CoreModule" />
   </ItemGroup>
   <ItemGroup Condition=" '$(UsesPLib)' == 'true' ">
-    <PackageReference Include="PLib" Version="4.17.1" />
+    <PackageReference Include="PLib" Version="4.26.0">
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
     <Reference Include="Newtonsoft.Json" />
     <Reference Include="Unity.TextMeshPro" />
     <Reference Include="UnityEngine.TextRenderingModule" />

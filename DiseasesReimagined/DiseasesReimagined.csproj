@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project Sdk="Microsoft.NET.Sdk">
     <PropertyGroup>
-        <TargetFramework>net471</TargetFramework>
+        <TargetFramework>netstandard21</TargetFramework>
         <AssemblyTitle>Diseases Reimagined</AssemblyTitle>
-        <Version>1.13.0</Version>
+        <Version>1.14.0</Version>
         <UsesPLib>true</UsesPLib>
     </PropertyGroup>
     <ItemGroup>
